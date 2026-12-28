@@ -44,8 +44,8 @@ logger = logging.getLogger(__name__)
 # ======================= CONFIGURATION =======================
 API_ID = int(os.getenv("API_ID", "37315449"))
 API_HASH = os.getenv("API_HASH", "6d6b368c86280ce7711632567cc4cfd1")
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9175352747:AAH3PnoGc1ysh1eDAAvAzLMl2bUE_u-vR5g")
-OWNER_IDS = [8633115824]
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9255980479:AAG2awSnZVWJ8w3pf4KNEcc6_x1iP0BYYpQ")
+OWNER_IDS = [8959877587,8923985884]
 
 KEEP_ALIVE_INTERVAL = 12
 START_TIME = datetime.datetime.now()
